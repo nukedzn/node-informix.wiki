@@ -1,9 +1,7 @@
-| #     | Goal                                       | Status      |   
-|:-----:|:-------------------------------------------|:-----------:|
-| 1     | Public API(s)                              | [issue #1](https://github.com/nukedzn/node-informix/issues/1) |   
-| 2     | Documentation                              | :snowflake: |
-| 3     | Windows support                            | :snowflake: |
-| 3.1   | Add CI builds for Windows                  | :snowflake: |
-| 4     | Optimisations                              | :snowflake: |
-| 4.1   | Check for memory leaks                     | :snowflake: |
-| 4.2   | Memory optimisations (where possible)      | :snowflake: |
+- [x] Public API(s) (issue [#1](https://github.com/nukedzn/node-informix/issues/1), PR [#18](https://github.com/nukedzn/node-informix/pull/18), [#22](https://github.com/nukedzn/node-informix/pull/22))
+- [x] Documentation ([API docs](http://nukedzn.github.io/node-informix/docs/))
+- [ ] Windows support
+  - [ ] Add CI builds for Windows
+- [ ] Optimisations
+  - [ ] Check for memory leaks
+  - [ ] Memory optimisations (where possible)
